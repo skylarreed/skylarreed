@@ -19,4 +19,7 @@ sykr@github:~$ neofetch
   <a href="https://linkedin.com/in/skylarreed12">
     <img src="https://img.shields.io/badge/linkedin-skylarreed12-3d7aa8?style=for-the-badge&labelColor=040912" alt="LinkedIn" />
   </a>
+  <a href="https://ko-fi.com/skylarreed">
+    <img src="https://img.shields.io/badge/ko--fi-skylarreed-3d7aa8?style=for-the-badge&labelColor=040912" alt="Ko-fi" />
+  </a>
 </p>
